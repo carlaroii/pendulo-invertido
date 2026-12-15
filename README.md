@@ -2,9 +2,9 @@
 
 Robot autoequilibrado de dos ruedas (péndulo invertido) desarrollado para la asignatura de **Teoría de Control** del Grado en Robótica (USC, EPSE Lugo). El proyecto cubre todo el ciclo: **diseño de la PCB en KiCad, fabricación, firmware en el ESP32 y ajuste del controlador** sobre el sistema real.
 
-<!-- Recomendado: añade aquí una foto o un GIF del robot equilibrándose, p. ej.:
-![Robot en funcionamiento](docs/img/robot.gif)
--->
+<p align="center">
+  <img src="docs/img/robot.jpg" width="70%" alt="Robot péndulo invertido montado">
+</p>
 
 ## Hardware
 
@@ -17,6 +17,7 @@ PCB de diseño propio, una sola placa que integra la electrónica de control y d
 | **TB6612FNG** | Driver doble de puente H para los dos motores DC |
 | **LM7805** + C1, C2 | Regulación a 5 V desde la batería |
 | Bornas Pila1, Motor1, Motor2 | Conexión de batería y motores |
+| Batería LiPo 2200 mAh + 2 motorreductores DC | Alimentación y tracción del robot |
 
 <p align="center">
   <img src="docs/img/pcb_componentes.png" width="45%" alt="Serigrafía de la PCB">
